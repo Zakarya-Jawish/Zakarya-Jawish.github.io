@@ -7,6 +7,8 @@
    - لإضافة صور شاشات لمشروع: ضع الصور في assets/projects/
      ثم اكتب مساراتها داخل images، مثل:
      images: ["assets/projects/doctor-1.png", "assets/projects/doctor-2.png"]
+   - (اختياري) thumbs: صور الشاشة فقط لعرضها داخل إطار الهاتف في بطاقة المشروع،
+     مفيدة عندما تكون صور images تصاميم متجر فيها إطار هاتف وعناوين.
    ===================================================================== */
 
 window.SITE = {
@@ -239,6 +241,7 @@ window.SITE = {
       ],
       tags: ["Flutter", "Cubit/BLoC", "Local notifications", "Design system"],
       links: [{ type: "play", url: "https://play.google.com/store/apps/details?id=com.clinic.code.patient" }],
+      thumbs: ["assets/projects/clinic-patient-thumb.jpg"],
       images: [
         "assets/projects/clinic-patient-1.jpg",
         "assets/projects/clinic-patient-2.jpg",

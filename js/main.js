@@ -236,9 +236,10 @@
 
   function projectVisual(p, index) {
     const images = p.images || [];
+    const thumbs = p.thumbs || images;
     const count = p.featured ? 2 : 1;
     const phones = Array.from({ length: count }, (_, i) => {
-      const src = images[i];
+      const src = thumbs[i];
       return `
         <div class="mini-phone">
           <div class="mini-screen${src ? " has-img" : ""}">
