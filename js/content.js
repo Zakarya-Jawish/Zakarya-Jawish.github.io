@@ -202,7 +202,7 @@ window.SITE = {
       ],
       tags: ["Flutter", "Cubit/BLoC", "Clean Architecture", "SignalR", "FCM", "Dio", "fl_chart"],
       links: [{ type: "play", url: "https://play.google.com/store/apps/details?id=com.clinic.code.doctor" }],
-      thumbs: ["assets/projects/clinic-doctor-thumb.jpg", "assets/projects/clinic-doctor-2.jpg"],
+      thumbs: ["assets/projects/clinic-doctor-thumb.jpg", "assets/projects/clinic-doctor-thumb-2.jpg"],
       images: [
         "assets/projects/clinic-doctor-1.jpg",
         "assets/projects/clinic-doctor-2.jpg",
